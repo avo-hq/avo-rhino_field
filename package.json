@@ -24,7 +24,7 @@
   "license": "Commercial",
   "private": true,
   "devDependencies": {
-    "esbuild": "^0.23.1",
+    "esbuild": "^0.25.0",
     "esbuild-visualizer": "^0.3.1"
   }
 }
