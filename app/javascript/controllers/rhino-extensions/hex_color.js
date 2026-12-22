@@ -1,6 +1,5 @@
 import Color from '@tiptap/extension-color'
 
-// rgbStyleToHex
 // from https://stackoverflow.com/a/3627747/5433572
 // and https://stackoverflow.com/questions/5623838/rgb-to-hex-and-hex-to-rgb
 function rgbStyleToHex(color) {
