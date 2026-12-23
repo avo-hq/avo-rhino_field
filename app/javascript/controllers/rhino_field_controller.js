@@ -1,10 +1,8 @@
 /* eslint-disable max-classes-per-file */
 import { Controller } from '@hotwired/stimulus'
 import RhinoEditor from './rhino_editor'
-// import { post } from '@rails/request.js'
 import { AttachmentManager } from 'rhino-editor'
 
-// rgbStyleToHex
 // from https://stackoverflow.com/a/3627747/5433572
 // and https://stackoverflow.com/questions/5623838/rgb-to-hex-and-hex-to-rgb
 function rgbStyleToHex(color) {
@@ -54,9 +52,7 @@ export default class extends Controller {
     document.querySelectorAll('.hidden-until-rhino-boots-up').forEach((element) => { element.classList.remove('hidden-until-rhino-boots-up') })
   }
 
-  onRhinoChange() {
-    // console.log('onRhinoChange')
-  }
+  onRhinoChange() {}
 
   onRhinoPaste() {}
 
@@ -101,22 +97,9 @@ export default class extends Controller {
     }
   }
 
-  // async openGallery() {
-  //   post(`${window.Avo.configuration.root_path}/media-library`, {
-  //     query: {
-  //       resource_name: this.resourceNameValue,
-  //       record_id: this.resourceIdValue,
-  //       controller_selector: this.element.dataset.rhinoFieldUniqueSelectorValue,
-  //       controller_name: this.identifier,
-  //     },
-  //     responseKind: 'turbo-stream',
-  //   })
-  // }
-
   // Invoked by the other controllers (media-library)
   insertAttachments(attachments, event) {
     console.log('insertAttachment<>', this, event)
-    // const { blob, path } = event.params
     const editorAttachments = attachments.map((attachment) => {
       const { blob, path } = attachment
 
@@ -158,7 +141,6 @@ export default class extends Controller {
   #initEditor() {
     RhinoEditor.define('avo-rhino-editor')
 
-    // on label click focus the editor
     this.labelElement.addEventListener('click', this.#focusEditor.bind(this))
   }
 
