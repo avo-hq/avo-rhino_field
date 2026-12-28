@@ -82,7 +82,7 @@ class Release
       # abort "❌ Failed to bundle" unless system "bundle"
 
       puts "== Bundling JS =="
-      abort "❌ Failed to bundle JS" unless system "yarn build"
+      abort "❌ Failed to bundle JS" unless system "yarn prod:build"
     end
 
     def commit
